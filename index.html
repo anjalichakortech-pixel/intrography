@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>CampusConnect AI – Your Future Starts Here</title>
+<meta name="claude:search" content="CampusConnect AI is a student career platform demo. Browse sample internships, jobs, scholarships, hackathons and courses, bookmark them, and chat with a demo AI career assistant. Dark navy and purple glassmorphism design with a 3D animated hero. Similar to an EdTech startup site.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#070b1f;--p:#8b5cf6;--b:#3b82f6;--c:#22d3ee;--t:#e8ecff;--m:#9aa4d0;--g:rgba(255,255,255,.06);--gb:rgba(255,255,255,.12);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:80px;scroll-behavior:smooth}
+*,*:before,*:after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--t);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:-20%;z-index:-1;background:radial-gradient(40% 40% at 20% 20%,#5b21b655,transparent),radial-gradient(40% 40% at 80% 30%,#0e7fd355,transparent),radial-gradient(40% 40% at 50% 90%,#06b6d433,transparent);animation:bg 18s ease-in-out infinite alternate}
+@keyframes bg{to{transform:translate(4%,3%) scale(1.1)}}
+h1,h2,h3,.logo{font-family:'Space Grotesk',system-ui,sans-serif;line-height:1.15;margin:0 0 .5em}
+a{color:inherit;text-decoration:none}
+.w{max-width:1120px;margin:auto;padding:0 20px}
+header{position:fixed;top:0;left:0;right:0;z-index:50;padding-top:env(safe-area-inset-top,0px);backdrop-filter:blur(16px);background:rgba(7,11,31,.65);border-bottom:1px solid var(--gb)}
+header .w{display:flex;align-items:center;gap:18px;height:64px}
+.logo{font-weight:700;font-size:1.25rem}.logo b{background:linear-gradient(90deg,var(--p),var(--c));-webkit-background-clip:text;background-clip:text;color:transparent}
+nav.in{display:none;gap:16px;margin-left:auto;color:var(--m);font-size:.9rem}
+nav.in a:hover,nav.in a.on{color:var(--c)}
+@media(min-width:1000px){nav.in{display:flex}}
+.btn{display:inline-block;border:0;cursor:pointer;color:#fff;font:500 .95rem Inter,sans-serif;padding:12px 22px;border-radius:999px;background:linear-gradient(90deg,var(--p),var(--b));box-shadow:0 8px 28px #7c3aed55;transition:.25s}
+.btn:hover{transform:translateY(-2px) scale(1.03);box-shadow:0 12px 34px #22d3ee55}
+.btn.o{background:var(--g);border:1px solid var(--gb);box-shadow:none}
+#mb{margin-left:auto}@media(min-width:1000px){#mb{margin-left:0}}
+#dr{position:fixed;top:0;right:0;bottom:0;width:min(300px,85vw);z-index:60;padding:80px 24px 24px;background:rgba(10,14,40,.96);backdrop-filter:blur(20px);border-left:1px solid var(--gb);transform:translateX(100%);transition:.35s;display:flex;flex-direction:column;gap:6px;overflow:auto}
+#dr.open{transform:none}#dr a{padding:10px 12px;border-radius:12px;color:var(--m)}#dr a:hover,#dr a.on{background:var(--g);color:var(--c)}
+section{padding:64px 0}
+.hero{position:relative;min-height:100vh;display:flex;align-items:center;padding-top:90px;overflow:hidden}
+#c{position:absolute;inset:0;width:100%;height:100%}
+.hero .w{position:relative;pointer-events:none}.hero .w>*{pointer-events:auto}
+.hero h1{font-size:clamp(2.4rem,7vw,5rem);max-width:640px}
+.gr{background:linear-gradient(90deg,var(--c),var(--p),var(--b));background-size:200%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sh 6s linear infinite}
+@keyframes sh{to{background-position:200%}}
+.sub{color:var(--m);font-size:1.15rem;max-width:520px}
+.gl,.card,.stat,.pn{background:var(--g);border:1px solid var(--gb);border-radius:20px;backdrop-filter:blur(14px)}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.card{padding:20px;transition:.3s;display:flex;flex-direction:column;gap:8px}
+.card:hover{transform:translateY(-6px) rotateX(2deg);border-color:var(--c);box-shadow:0 18px 40px #4c1d9540}
+.card h3{font-size:1.1rem;margin:0}.card p{margin:0;color:var(--m);font-size:.9rem}.org{color:var(--t)!important}
+.cat{text-align:center;cursor:pointer;font-size:.95rem}.cat span{display:block;font-size:2rem}
+.pill,.smp{font-size:.7rem;padding:2px 10px;border-radius:99px;background:#8b5cf633;color:#c4b5fd}.smp{background:#f59e0b22;color:#fbbf24}
+.meta,.row{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:auto}
+.tags{display:flex;flex-wrap:wrap;gap:6px}.tags span{font-size:.72rem;color:var(--c);border:1px solid #22d3ee44;padding:1px 8px;border-radius:99px}
+.save{background:none;border:1px solid var(--gb);color:var(--t);border-radius:99px;padding:5px 12px;cursor:pointer}.save.on{background:#22d3ee22;border-color:var(--c);color:var(--c)}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 24px}
+.chip{border:1px solid var(--gb);background:var(--g);color:var(--m);padding:6px 14px;border-radius:99px;cursor:pointer;font:inherit;font-size:.85rem}.chip.on{background:var(--p);color:#fff;border-color:var(--p)}
+input,textarea,select{width:100%;background:var(--g);border:1px solid var(--gb);color:var(--t);border-radius:14px;padding:12px 16px;font:inherit}input:focus,textarea:focus{outline:2px solid var(--c)}
+.sk{height:190px;border-radius:20px;background:linear-gradient(90deg,var(--g),#ffffff14,var(--g));background-size:200%;animation:sh 1.2s linear infinite}
+.empty{grid-column:1/-1;text-align:center;color:var(--m);padding:40px}
+.stat{padding:24px;text-align:center}.stat b{font:700 2.4rem 'Space Grotesk';color:var(--c);display:block}
+.rd{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));counter-reset:s}.rd .pn:before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,var(--p),var(--c));margin-bottom:10px;font-weight:700}
+.pn{padding:22px}
+.rv{opacity:0;transform:translateY(28px);transition:.7s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none}
+.page{animation:pg .5s ease}@keyframes pg{from{opacity:0;transform:translateY(14px)}}
+.chat{height:380px;overflow:auto;padding:16px;display:flex;flex-direction:column;gap:10px}
+.msg{max-width:85%;padding:10px 14px;border-radius:16px;background:var(--g);font-size:.92rem}.msg.u{align-self:flex-end;background:linear-gradient(90deg,var(--p),var(--b))}.msg small{display:block;color:var(--c);font-size:.7rem;margin-bottom:4px}
+.msg ul{margin:6px 0 0;padding-left:18px}
+.fm{display:grid;gap:12px;max-width:460px}.tabs{display:flex;gap:8px;margin-bottom:16px}
+.bar{height:8px;border-radius:9px;background:var(--g);overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--p),var(--c));transition:1s}
+.note{font-size:.8rem;color:#fbbf24;background:#f59e0b14;border:1px solid #f59e0b33;border-radius:12px;padding:8px 12px;display:inline-block;margin:0 0 16px}
+footer{border-top:1px solid var(--gb);padding:36px 0;color:var(--m);font-size:.9rem;text-align:center}footer a{margin:0 8px}footer a:hover{color:var(--c)}
+.pgh{padding-top:110px}.pgh h1{font-size:clamp(2rem,5vw,3rem)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header><div class="w"><a href="#home" class="logo">Campus<b>Connect</b> AI</a><nav class="in" id="nv"></nav><a href="#login" class="btn" id="hb" style="padding:8px 18px">Login</a><button class="chip" id="mb" aria-label="Menu">☰ Menu</button></div></header>
+<aside id="dr"></aside>
+<main id="app"></main>
+<footer><div class="w"><div id="fl"></div><p>© 2026 CampusConnect AI · Demo project. All listings are sample data, not verified live opportunities.</p></div></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+const $=s=>document.querySelector(s),L={i:"Internship",j:"Job",s:"Scholarship",h:"Hackathon",c:"Course",u:"Startup",e:"Event"},ICON={i:"💼",j:"🧑‍💻",s:"🎓",h:"🏆",c:"📚",u:"🚀",e:"🎉"};
+const ld=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},sv=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+const D=`i|Frontend Developer Intern|Sample Studio A|Remote|React,Web|Build UI components with a product team.|Rolling
+i|Data Analyst Intern|Sample Analytics Co|Bengaluru|Python,Data|Clean data and build dashboards.|Rolling
+i|UI/UX Design Intern|Sample Design Lab|Hybrid|Design,Figma|Design flows and prototypes.|Rolling
+i|Marketing Intern|Sample Media|Remote|Marketing,Writing|Create campaigns and social content.|Rolling
+i|ML Research Intern|Sample AI Lab|Remote|AI,Python|Assist with model experiments.|Rolling
+j|Junior Software Engineer|Sample Tech Pvt|Pune|JavaScript,Web|Full-time entry-level engineering role.|Rolling
+j|Graduate Business Analyst|Sample Consulting|Mumbai|Data,Business|Analyse business problems for clients.|Rolling
+j|Customer Success Associate|Sample SaaS|Remote|Communication|Help new users get value fast.|Rolling
+j|Cybersecurity Trainee|Sample Secure|Hyderabad|Security,Networks|Learn SOC monitoring on the job.|Rolling
+s|Merit Excellence Scholarship|Sample Foundation|Any|Merit,Tuition|For students with high academic scores.|Sample date
+s|Women in Tech Grant|Sample Trust|Global|Women,Tech|Support for women in computing degrees.|Sample date
+s|First-Generation Learner Award|Sample Fund|Any|Need-based|For first-generation college students.|Sample date
+s|STEM Innovators Scholarship|Sample Society|Any|STEM,Research|Funding for science and engineering projects.|Sample date
+h|Campus Build Sprint 48h|Sample Hack Club|Online|AI,Web|Build and demo a solution in 48 hours.|Sample date
+h|Green Tech Challenge|Sample Eco Org|Hybrid|Climate,IoT|Solve a sustainability problem.|Sample date
+h|Prompt Engineering Arena|Sample Community|Online|AI,Prompting|Compete with creative AI prompts.|Sample date
+c|Python for Everybody|Sample Learning|Online|Python,Beginner|Self-paced, certificate on completion.|Self-paced
+c|Intro to UI Design|Sample Academy|Online|Design,Figma|Learn design fundamentals.|Self-paced
+c|Cloud Basics Certification|Sample Cloud School|Online|Cloud,Security|Prep for an entry-level cloud exam.|Self-paced
+c|Public Speaking Masterclass|Sample Skills|Online|Communication|Present with confidence.|Self-paced
+u|Campus Startup Incubator|Sample Ventures|Hybrid|Startup,Pitch|Mentorship and seed-stage guidance.|Sample date
+u|Student Founders Pitch Day|Sample Angels|Online|Startup,Business|Pitch your idea to a panel.|Sample date
+e|Career Fair Week|Sample University|On campus|Networking|Meet recruiters and alumni.|Sample date
+e|Resume Workshop Live|Sample Career Cell|Online|Resume,Career|Hands-on resume review session.|Sample date`.split("\n").map((r,n)=>{const a=r.split("|");return{id:"o"+n,t:a[0],n:a[1],o:a[2],l:a[3],g:a[4].split(","),d:a[5],dl:a[6]}});
+let saved=ld("cc_s",[]),user=ld("cc_u",null);
+const card=o=>`<article class="card rv"><div class="meta"><span class="pill">${ICON[o.t]} ${L[o.t]}</span><span class="smp">Sample</span></div><h3>${o.n}</h3><p class="org">${o.o} · ${o.l}</p><p>${o.d}</p><div class="tags">${o.g.map(g=>`<span>${g}</span>`).join("")}</div><div class="row"><small>${o.dl}</small>${sv_(o.id)}</div></article>`;
+const sv_=id=>`<button class="save ${saved.includes(id)?"on":""}" data-id="${id}">${saved.includes(id)?"★ Saved":"☆ Save"}</button>`;
+const of=t=>D.filter(o=>o.t==t);
+const grid=l=>`<div class="grid">${l.map(card).join("")}</div>`;
+const hd=(t,s)=>`<div class="w pgh"><h1 class="gr">${t}</h1><p class="sub">${s}</p><p class="note">⚠ Sample data for demonstration — not verified live listings. Always check official sources.</p></div>`;
+function finder(types,title,sub){return()=>{const tg=types?[...new Set(of(types).flatMap(o=>o.g))]:Object.keys(L);return`<div class="page">${hd(title,sub)}<div class="w"><input id="q" placeholder="Search by title, company or skill…" aria-label="Search"><div class="chips" id="ch"><button class="chip on" data-f="">All</button>${tg.map(g=>`<button class="chip" data-f="${g}">${types?g:L[g]}</button>`).join("")}</div><div class="grid" id="g">${'<div class="sk"></div>'.repeat(6)}</div></div></div>`}}
+function bindFinder(types){let f="",q="";const g=$("#g");const go=()=>{const l=D.filter(o=>(!types||o.t==types)&&(!f||(types?o.g.includes(f):o.t==f))&&(!q||(o.n+o.o+o.g+o.d).toLowerCase().includes(q)));g.innerHTML=l.length?l.map(card).join(""):`<div class="empty">😕 No matches. Try another keyword or clear filters.</div>`;reveal()};setTimeout(go,450);$("#q").oninput=e=>{q=e.target.value.toLowerCase().trim();go()};$("#ch").onclick=e=>{const b=e.target.closest(".chip");if(!b)return;f=b.dataset.f;document.querySelectorAll("#ch .chip").forEach(c=>c.classList.toggle("on",c===b));go()}}
+const cats=()=>Object.keys(L).map(k=>`<a href="#${{i:"internships",j:"jobs",s:"scholarships",h:"hackathons",c:"courses",u:"explore",e:"explore"}[k]}" class="card cat rv"><span>${ICON[k]}</span>${L[k]}s</a>`).join("");
+const pages={
+home:()=>`<section class="hero"><canvas id="c"></canvas><div class="w"><p class="pill" style="display:inline-block">✨ AI-powered student opportunities</p><h1>Your <span class="gr">Future</span> Starts Here.</h1><p class="sub">One Platform. Endless Opportunities. Smarter Careers.</p><p style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn" href="#explore">Explore Opportunities</a><a class="btn o" href="#login">Get Started</a></p></div></section>
+<section><div class="w"><h2 class="rv">Opportunity categories</h2><div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(150px,1fr))">${cats()}</div></div></section>
+<section><div class="w"><h2 class="rv">Featured internships <small class="smp">sample</small></h2>${grid(of("i").slice(0,3))}</div></section>
+<section><div class="w"><h2 class="rv">Latest scholarships <small class="smp">sample</small></h2>${grid(of("s").slice(0,3))}</div></section>
+<section><div class="w"><h2 class="rv">Trending hackathons <small class="smp">sample</small></h2>${grid(of("h"))}</div></section>
+<section><div class="w"><h2 class="rv">Your career roadmap</h2><div class="rd">${["Explore interests","Build skills with courses","Create projects and a resume","Apply and get hired"].map(s=>`<div class="pn rv"><h3>${s}</h3></div>`).join("")}</div></div></section>
+<section><div class="w"><div class="gl pn rv" style="text-align:center;padding:40px"><h2>Meet your AI Career Assistant</h2><p class="sub" style="margin:0 auto 20px">Ask about internships, scholarships, resumes and skills.</p><a class="btn" href="#assistant">Chat now</a></div></div></section>
+<section><div class="w"><h2 class="rv">Platform at a glance</h2><div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(170px,1fr))">${[[12,"Pages built"],[8,"Opportunity types"],[23,"Sample listings"],[100,"% free demo"]].map(s=>`<div class="stat rv"><b class="cnt" data-n="${s[0]}">0</b>${s[1]}</div>`).join("")}</div><p class="note" style="margin-top:14px">Demo figures describe this prototype, not real student outcomes.</p></div></section>
+<section><div class="w"><h2 class="rv">What students could say</h2><p class="note">Illustrative sample testimonials for the demo.</p><div class="grid">${[["Found a scholarship matching my profile in minutes.","Student, Engineering"],["The roadmap made my goals clear.","Student, Commerce"],["Resume tips from the assistant were super practical.","Student, Design"]].map(t=>`<div class="card rv"><p class="org">“${t[0]}”</p><p>— ${t[1]}</p></div>`).join("")}</div></div></section>`,
+explore:finder(null,"Explore Opportunities","Everything in one place: internships, jobs, scholarships, hackathons, courses, startups and events."),
+internships:finder("i","Internship Finder","Gain experience while you study."),
+jobs:finder("j","Job Finder","Entry-level roles for fresh graduates."),
+scholarships:finder("s","Scholarship Finder","Funding to support your education."),
+hackathons:finder("h","Hackathons & Competitions","Build, compete and win."),
+courses:finder("c","Courses & Certifications","Upskill at your own pace."),
+assistant:()=>`<div class="page">${hd("AI Career Assistant","Ask about careers, resumes, skills or scholarships.")}<div class="w"><p class="note" style="margin-top:-8px">Demo mode: rule-based sample guidance, not a live AI model.</p><div class="gl"><div class="chat" id="ct"><div class="msg"><small>Demo assistant</small>Hi! Tell me your interests, e.g. “internships in AI” or “scholarships for women”.</div></div><form id="af" style="display:flex;gap:8px;padding:12px"><input id="ai" placeholder="Type your question…" aria-label="Message"><button class="btn">Send</button></form></div><div class="chips" style="margin-top:14px">${["Internships in AI","Scholarship for women","Improve my resume","Skills for web development"].map(c=>`<button class="chip qs">${c}</button>`).join("")}</div></div></div>`,
+dashboard:()=>{if(!user)return`<div class="page">${hd("Student Dashboard","Log in to see your profile and saved opportunities.")}<div class="w"><a class="btn" href="#login">Login / Sign Up</a></div></div>`;const s=D.filter(o=>saved.includes(o.id)),p=Math.min(100,40+(user.interest?30:0)+Math.min(30,s.length*10));return`<div class="page">${hd("Hi, "+user.name+" 👋","Your personal dashboard.")}<div class="w"><div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr))"><div class="stat"><b>${s.length}</b>Saved</div><div class="stat"><b>${p}%</b>Profile complete<div class="bar" style="margin-top:8px"><i style="width:${p}%"></i></div></div></div><h2 style="margin-top:32px">Interests</h2><form id="pf" class="fm"><input id="pi" placeholder="e.g. AI, design, finance" value="${(user.interest||"").replace(/"/g,"&quot;")}"><button class="btn">Save profile</button></form><h2 style="margin-top:32px">Saved opportunities</h2>${s.length?grid(s):'<div class="empty">Nothing saved yet. Tap ☆ Save on any opportunity.</div>'}<p><button class="btn o" id="lo" style="margin-top:20px">Log out</button></p></div></div>`},
+about:()=>`<div class="page">${hd("About Us","Making opportunity discovery simple for every student.")}<div class="w"><div class="grid">${[["Our mission","Help students find the right opportunity at the right time."],["Our approach","Smart search, saved lists and AI guidance in one clean place."],["This demo","A prototype with sample data. Real integrations (Supabase/Firebase, live APIs) can be connected next."]].map(a=>`<div class="card rv"><h3>${a[0]}</h3><p>${a[1]}</p></div>`).join("")}</div></div></div>`,
+contact:()=>`<div class="page">${hd("Contact Us","Questions or feedback? Send a message.")}<div class="w"><form id="cf" class="fm"><input required placeholder="Your name"><input required type="email" placeholder="Email"><textarea required rows="4" placeholder="Message"></textarea><button class="btn">Send message</button><p id="cm" class="sub"></p></form></div></div>`,
+login:()=>`<div class="page">${hd("Welcome","Log in or create a demo account.")}<div class="w"><div class="tabs"><button class="chip on" data-m="in">Login</button><button class="chip" data-m="up">Sign Up</button></div><form id="lf" class="fm"><input id="ln" placeholder="Full name" style="display:none"><input id="le" required type="email" placeholder="Email"><input id="lp" required type="password" minlength="6" placeholder="Password (min 6)"><button class="btn" id="lb">Login</button><p class="sub" style="font-size:.8rem">Demo only: no password is stored or sent anywhere.</p></form></div></div>`};
+const NAV=[["home","Home"],["explore","Explore"],["internships","Internships"],["jobs","Jobs"],["scholarships","Scholarships"],["hackathons","Hackathons"],["courses","Courses"],["assistant","AI Assistant"],["dashboard","Dashboard"],["about","About"],["contact","Contact"],["login","Login / Sign Up"]];
+$("#dr").innerHTML=NAV.map(n=>`<a href="#${n[0]}">${n[1]}</a>`).join("");
+$("#nv").innerHTML=NAV.slice(1,8).map(n=>`<a href="#${n[0]}">${n[1]}</a>`).join("");
+$("#fl").innerHTML=NAV.map(n=>`<a href="#${n[0]}">${n[1]}</a>`).join("");
+let io,raf=0;
+function reveal(){io&&io.disconnect();io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add("in");if(e.target.classList.contains("cnt"))count(e.target);io.unobserve(e.target)}),{threshold:.15});document.querySelectorAll(".rv,.cnt").forEach(x=>io.observe(x))}
+function count(el){const n=+el.dataset.n,t0=performance.now();(function f(t){const k=Math.min(1,(t-t0)/1400);el.textContent=Math.round(n*(1-Math.pow(1-k,3)));k<1&&requestAnimationFrame(f)})(t0)}
+function render(){cancelAnimationFrame(raf);const r=location.hash.slice(1),k=pages[r]?r:"home";$("#app").innerHTML=pages[k]();$("#dr").classList.remove("open");document.querySelectorAll("#dr a,#nv a").forEach(a=>a.classList.toggle("on",a.getAttribute("href")=="#"+k));$("#hb").textContent=user?"Hi, "+user.name.split(" ")[0]:"Login";$("#hb").href=user?"#dashboard":"#login";window.scrollTo(0,0);
+if(["internships","jobs","scholarships","hackathons","courses"].includes(k))bindFinder({internships:"i",jobs:"j",scholarships:"s",hackathons:"h",courses:"c"}[k]);else if(k=="explore")bindFinder(null);
+if(k=="home")scene();if(k=="assistant")bindChat();if(k=="login")bindLogin();if(k=="contact")$("#cf").onsubmit=e=>{e.preventDefault();$("#cm").textContent="✅ Thanks! This demo form does not send data anywhere.";e.target.reset()};
+if(k=="dashboard"&&user){$("#pf").onsubmit=e=>{e.preventDefault();user.interest=$("#pi").value.trim();sv("cc_u",user);render()};$("#lo").onclick=()=>{user=null;sv("cc_u",null);location.hash="#home";render()}}
+reveal()}
+addEventListener("hashchange",render);
+document.addEventListener("click",e=>{const b=e.target.closest(".save");if(b){const id=b.dataset.id;saved=saved.includes(id)?saved.filter(x=>x!=id):[...saved,id];sv("cc_s",saved);document.querySelectorAll(`.save[data-id="${id}"]`).forEach(x=>{const on=saved.includes(id);x.classList.toggle("on",on);x.textContent=on?"★ Saved":"☆ Save"});return}
+if(e.target.closest("#mb"))$("#dr").classList.toggle("open");else if(!e.target.closest("#dr"))$("#dr").classList.remove("open")});
+function bindLogin(){let m="in";document.querySelector(".tabs").onclick=e=>{const b=e.target.closest(".chip");if(!b)return;m=b.dataset.m;document.querySelectorAll(".tabs .chip").forEach(c=>c.classList.toggle("on",c===b));$("#ln").style.display=m=="up"?"block":"none";$("#lb").textContent=m=="up"?"Create account":"Login"};$("#lf").onsubmit=e=>{e.preventDefault();const em=$("#le").value;user={name:(m=="up"&&$("#ln").value.trim())||em.split("@")[0],email:em};sv("cc_u",user);location.hash="#dashboard"}}
+function reply(q){q=q.toLowerCase();let it=[],t="";const pick=(ty,kw)=>{const l=of(ty),m=l.filter(o=>kw.some(w=>(o.n+o.g).toLowerCase().includes(w)));return(m.length?m:l).slice(0,3)};const kw=q.split(/\W+/).filter(w=>w.length>2);
+if(/resume|cv/.test(q))t="Resume tips: keep it to one page, lead with projects and impact (numbers help), list skills that match the role, and tailor each version to the job post.";
+else if(/skill/.test(q))t=/ai|data|ml/.test(q)?"Suggested skills: Python, SQL, statistics, ML basics, Git.":/design|ui|ux/.test(q)?"Suggested skills: Figma, design systems, user research, prototyping.":/web|front|react|dev/.test(q)?"Suggested skills: HTML/CSS, JavaScript, React, Git, APIs.":"Suggested skills: communication, Git, spreadsheets, one portfolio project.";
+else if(/scholar|fund|grant/.test(q)){t="Scholarships worth checking (confirm eligibility on the official page):";it=pick("s",kw)}
+else if(/hack|compet/.test(q)){t="Competitions to try:";it=pick("h",kw)}
+else if(/course|learn|certif/.test(q)){t="Courses to start with:";it=pick("c",kw)}
+else if(/job|hire|work/.test(q)){t="Entry-level roles to explore:";it=pick("j",kw)}
+else if(/intern/.test(q)){t="Internships that match:";it=pick("i",kw)}
+else t="Career tip: pick one direction, build 2–3 projects, share them publicly, then apply widely. Try asking about internships, scholarships, skills or your resume.";
+return`<small>Demo assistant · sample guidance</small>${t}${it.length?"<ul>"+it.map(o=>`<li>${o.n} — ${o.o} <i>(sample)</i></li>`).join("")+"</ul>":""}`}
+function bindChat(){const ct=$("#ct"),add=(h,u)=>{const d=document.createElement("div");d.className="msg"+(u?" u":"");d.innerHTML=h;ct.appendChild(d);ct.scrollTop=ct.scrollHeight;return d};const ask=q=>{if(!q.trim())return;add(q.replace(/</g,"&lt;"),1);const w=add("<small>Demo assistant</small>Thinking…");setTimeout(()=>{w.innerHTML=reply(q);ct.scrollTop=ct.scrollHeight},600)};$("#af").onsubmit=e=>{e.preventDefault();ask($("#ai").value);$("#ai").value=""};document.querySelectorAll(".qs").forEach(b=>b.onclick=()=>ask(b.textContent))}
+function scene(){const c=$("#c");if(!c||!window.THREE)return;const mob=innerWidth<700,R=new THREE.WebGLRenderer({canvas:c,alpha:true,antialias:!mob});R.setPixelRatio(Math.min(devicePixelRatio,mob?1.25:2));const S=new THREE.Scene(),C=new THREE.PerspectiveCamera(50,1,.1,100);C.position.z=8;S.add(new THREE.AmbientLight(0x8899ff,.8));const pl=new THREE.PointLight(0x22d3ee,2,40);pl.position.set(4,4,6);S.add(pl);const pl2=new THREE.PointLight(0x8b5cf6,2,40);pl2.position.set(-5,-2,4);S.add(pl2);
+const M=(c,e)=>new THREE.MeshStandardMaterial({color:c,metalness:.5,roughness:.25,emissive:e||0,emissiveIntensity:.35});const G=new THREE.Group();S.add(G);
+const cap=new THREE.Group();const top=new THREE.Mesh(new THREE.BoxGeometry(2.2,.12,2.2),M(0x1e3a8a,0x3b82f6));top.rotation.y=Math.PI/4;const bs=new THREE.Mesh(new THREE.CylinderGeometry(.75,.85,.5,24),M(0x312e81,0x8b5cf6));bs.position.y=-.3;const tl=new THREE.Mesh(new THREE.CylinderGeometry(.03,.03,.9,8),M(0xfbbf24));tl.position.set(1,-.4,0);cap.add(top,bs,tl);cap.position.set(1.8,.8,0);
+const lap=new THREE.Group();const lb=new THREE.Mesh(new THREE.BoxGeometry(2,.08,1.4),M(0x334155));const ls=new THREE.Mesh(new THREE.BoxGeometry(2,1.3,.06),M(0x0e7490,0x22d3ee));ls.position.set(0,.65,-.7);ls.rotation.x=-.25;lap.add(lb,ls);lap.position.set(-1.9,-1,0);lap.rotation.x=.3;
+const kn=new THREE.Mesh(new THREE.TorusKnotGeometry(.8,.25,mob?60:120,12),M(0x7c3aed,0x8b5cf6));kn.position.set(.2,-.6,-1.5);
+const fl=[];for(let i=0;i<5;i++){const m=new THREE.Mesh(i%2?new THREE.OctahedronGeometry(.3):new THREE.IcosahedronGeometry(.3),M(i%2?0x22d3ee:0x3b82f6,0x22d3ee));m.position.set((Math.random()-.5)*9,(Math.random()-.5)*5,(Math.random()-.5)*3-1);m.userData.s=Math.random()*2+1;fl.push(m);G.add(m)}
+G.add(cap,lap,kn);if(mob)G.scale.setScalar(.6);
+const N=mob?120:380,pa=new Float32Array(N*3).map(()=>(Math.random()-.5)*16),pg=new THREE.BufferGeometry();pg.setAttribute("position",new THREE.BufferAttribute(pa,3));const pts=new THREE.Points(pg,new THREE.PointsMaterial({color:0x67e8f9,size:.04,transparent:.7}));S.add(pts);
+let mx=0,my=0;const mv=e=>{mx=(e.clientX/innerWidth-.5)*2;my=(e.clientY/innerHeight-.5)*2};addEventListener("pointermove",mv);
+const rs=()=>{const p=c.parentElement;R.setSize(p.clientWidth,p.clientHeight,false);C.aspect=p.clientWidth/p.clientHeight;C.updateProjectionMatrix();G.position.x=p.clientWidth>900?1.5:0};rs();addEventListener("resize",rs);
+const t0=performance.now();(function a(){if(!document.body.contains(c)){removeEventListener("pointermove",mv);removeEventListener("resize",rs);R.dispose();return}raf=requestAnimationFrame(a);if(document.hidden)return;const t=(performance.now()-t0)/1000;cap.rotation.y=t*.6;cap.position.y=.8+Math.sin(t)*.25;lap.position.y=-1+Math.sin(t*1.2+1)*.2;kn.rotation.x=t*.4;kn.rotation.y=t*.5;fl.forEach((m,i)=>{m.rotation.x=t*.5;m.rotation.y=t*.7;m.position.y+=Math.sin(t*m.userData.s+i)*.003});pts.rotation.y=t*.03;G.rotation.y+=(mx*.4-G.rotation.y)*.05;G.rotation.x+=(my*.25-G.rotation.x)*.05;R.render(S,C)})()}
+render();
+</script>
+</body>
+</html>
